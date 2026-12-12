@@ -1,0 +1,22 @@
+# hello55aaseclab 项目说明
+
+## 组织规则
+
+开始任务前，读取以下四份文件，按其中适用的规则开展工作。
+
+- [章程仓库说明](third_party/constitution/README.md)
+- [通用原则](third_party/constitution/GENERAL_PRINCIPLES.md)
+- [组织章程](third_party/constitution/BYLAWS.md)
+- [协作协议](third_party/constitution/PROTOCOL.md)
+
+## 项目参数
+
+| 参数 | 值 |
+| --- | --- |
+| GitHub 仓库 | [55aaseclab/hello55aaseclab](https://github.com/55aaseclab/hello55aaseclab) |
+| 交付记号 | `HELLO` |
+| 总 PRD | [PRD.md](PRD.md) |
+| PRD 技能 | `pm-prd-writer` |
+| BitOS MCP | `https://wanghai.jianxiaoyitech.com/mcp` |
+| BitOS 团队 | [55aaseclab](https://wanghai.jianxiaoyitech.com/switch?team=t32f819b3)（t32f819b3） |
+| BitOS 项目 | `hello55aaseclab` |

@@ -1,0 +1,4 @@
+[submodule "third_party/constitution"]
+	path = third_party/constitution
+	url = https://github.com/55aaseclab/constitution.git
+	branch = main

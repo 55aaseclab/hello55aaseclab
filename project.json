@@ -1,0 +1,28 @@
+{
+  "project_name": "hello55aaseclab",
+  "repository": "55aaseclab/hello55aaseclab",
+  "issue_prefix": "HELLO",
+  "summary": "55AA SecLab 新成员协作练习仓。",
+  "description": "通过一个问候程序练习从 GitHub Issue、BitOS 待办和 PRD 到 Paseo 开发、GitHub 评审及结案。",
+  "prd_skill": "pm-prd-writer",
+  "bitos": {
+    "mcp": "https://wanghai.jianxiaoyitech.com/mcp",
+    "team_name": "55aaseclab",
+    "team_id": "t32f819b3",
+    "project": "hello55aaseclab"
+  },
+  "submodules": {
+    "third_party/constitution": "组织章程与协作协议"
+  },
+  "usage": [
+    "安装 Python 3。在仓库根目录运行程序和测试。",
+    "",
+    "```sh",
+    "python3 hello.py",
+    "python3 -m unittest discover -s tests",
+    "```",
+    "",
+    "用 `paseo .` 打开项目。按 [PRD 的练习步骤](PRD.md#22-练习流程)领取任务。",
+    "每位学员从 `v0.1.0` 创建个人练习目标分支。"
+  ]
+}

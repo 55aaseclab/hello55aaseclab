@@ -1,0 +1,14 @@
+# hello55aaseclab 项目说明
+
+## 组织规则
+
+开始任务前，阅读并遵循下列文件中适用的规则。
+
+- @third_party/constitution/README.md
+- @third_party/constitution/GENERAL_PRINCIPLES.md
+- @third_party/constitution/BYLAWS.md
+- @third_party/constitution/PROTOCOL.md
+
+## 项目参数
+
+@AGENTS.md
